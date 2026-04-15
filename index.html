@@ -396,8 +396,8 @@
           <div class="security-point">
             <div class="security-point-icon">🔑</div>
             <div>
-              <h4>OAuth 2.0 + MSAL v3</h4>
-              <p>Industry-standard authentication via Microsoft's own identity platform. Tokens never leave your session.</p>
+              <h4>NAA — Nested App Authentication</h4>
+              <p>Uses MSAL v3 with <code>createNestablePublicClientApplication</code> for seamless SSO inside Outlook's task pane — no popups, no redirects. Microsoft-recommended for 2025+.</p>
             </div>
           </div>
           <div class="security-point">
@@ -412,6 +412,20 @@
             <div>
               <h4>GDPR &amp; HIPAA Compatible</h4>
               <p>Because no data leaves your tenant, MailMerge-Pro is compatible with GDPR, HIPAA, and other data residency requirements.</p>
+            </div>
+          </div>
+          <div class="security-point">
+            <div class="security-point-icon">🔐</div>
+            <div>
+              <h4>sessionStorage Tokens</h4>
+              <p>Authentication tokens stored in sessionStorage, not localStorage. Tokens are automatically cleared when the browser tab closes — preventing token theft.</p>
+            </div>
+          </div>
+          <div class="security-point">
+            <div class="security-point-icon">🛡️</div>
+            <div>
+              <h4>XSS Protection</h4>
+              <p><code>sanitizeHtml()</code> strips script tags, iframes, event handlers, and dangerous URLs from all HTML content. Merge fields are HTML-escaped.</p>
             </div>
           </div>
 
