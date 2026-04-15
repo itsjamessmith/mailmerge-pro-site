@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — MailMerge-Pro</title>
+  <meta name="description" content="MailMerge-Pro privacy policy. Learn how we protect your data and privacy.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="MailMerge-Pro home">
+        <svg viewBox="0 0 64 64" width="36" height="36" aria-hidden="true">
+          <rect width="64" height="64" rx="12" fill="#0078d4"/>
+          <text x="32" y="46" font-family="Inter,sans-serif" font-size="38" font-weight="700" fill="#fff" text-anchor="middle">M</text>
+        </svg>
+        MailMerge-Pro
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html#features">Features</a></li>
+        <li><a href="index.html#security">Security</a></li>
+        <li><a href="index.html#pricing">Pricing</a></li>
+        <li><a href="index.html#faq">FAQ</a></li>
+        <li><a href="index.html" class="btn btn-primary nav-cta">Get it Free</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="subpage-hero">
+    <div class="container">
+      <h1>Privacy Policy</h1>
+      <p>Last updated: January 2026</p>
+    </div>
+  </section>
+
+  <!-- Content -->
+  <section class="subpage-content">
+    <div class="container">
+
+      <h2>Overview</h2>
+      <p>MailMerge-Pro ("the Add-in") is a free, open-source Outlook add-in for Microsoft 365. We are deeply committed to your privacy. This Privacy Policy explains what data the Add-in accesses, how it is used, and how it is stored.</p>
+      <p><strong>The core principle: Your data never leaves your Microsoft 365 tenant.</strong> MailMerge-Pro does not operate any backend servers, does not collect any user data, and does not use any third-party analytics or tracking services.</p>
+
+      <h2>What Data Does the Add-in Access?</h2>
+      <p>MailMerge-Pro requests the following Microsoft Graph API permissions:</p>
+      <ul>
+        <li><strong>Mail.Send</strong> — To send emails on your behalf via Microsoft Graph API</li>
+        <li><strong>User.Read</strong> — To read your basic profile information (name, email) for the sender address</li>
+      </ul>
+      <p>The Add-in also accesses:</p>
+      <ul>
+        <li><strong>Spreadsheet data</strong> — The Excel or CSV file you upload, which is processed entirely in your browser</li>
+        <li><strong>Email compose window</strong> — The current email content in Outlook's compose mode</li>
+        <li><strong>Attachments</strong> — Files you upload for attachment, processed entirely in your browser</li>
+      </ul>
+
+      <h2>What Data Is Stored?</h2>
+      <h3>Browser sessionStorage (cleared on tab close)</h3>
+      <ul>
+        <li>Authentication tokens (MSAL v3 cache)</li>
+        <li>Temporary campaign data during active use</li>
+      </ul>
+      <h3>Browser localStorage (persisted until cleared)</h3>
+      <ul>
+        <li>Saved email templates</li>
+        <li>User preferences (language, theme)</li>
+        <li>Saved contact groups</li>
+        <li>Campaign history metadata</li>
+      </ul>
+      <p>All locally stored data is cleared when you sign out of the Add-in or clear your browser data.</p>
+
+      <h2>What Data Is NOT Collected</h2>
+      <ul>
+        <li>❌ No personal information is sent to any external server</li>
+        <li>❌ No analytics or telemetry data</li>
+        <li>❌ No cookies</li>
+        <li>❌ No tracking pixels or third-party scripts</li>
+        <li>❌ No usage statistics</li>
+        <li>❌ No email content or recipient data is stored outside your browser</li>
+      </ul>
+
+      <h2>Third-Party Services</h2>
+      <p>MailMerge-Pro communicates only with official Microsoft services:</p>
+      <ul>
+        <li><strong>Microsoft Graph API</strong> (graph.microsoft.com) — for sending emails and reading user profile</li>
+        <li><strong>Microsoft Identity Platform</strong> (login.microsoftonline.com) — for OAuth 2.0 authentication</li>
+      </ul>
+      <p>No other third-party services, servers, APIs, or CDNs are used by the Add-in.</p>
+
+      <h2>Data Retention</h2>
+      <p>Authentication tokens are stored in sessionStorage and are automatically cleared when the browser tab is closed. Saved templates and preferences in localStorage persist until you explicitly clear them or sign out. No data is retained on any external server because no external server is used.</p>
+
+      <h2>GDPR Compliance</h2>
+      <p>Because MailMerge-Pro does not collect, process, or store any personal data on external servers, it is inherently compatible with the General Data Protection Regulation (GDPR). Your data remains within your Microsoft 365 tenant, which is governed by your organization's own data processing agreements with Microsoft.</p>
+
+      <h2>Children's Privacy</h2>
+      <p>MailMerge-Pro is designed for business use and is not directed at children under 13. We do not knowingly collect data from children.</p>
+
+      <h2>Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated "Last updated" date. Since the Add-in is open source, all changes are also visible in the public GitHub repository.</p>
+
+      <h2>Contact</h2>
+      <p>If you have questions about this Privacy Policy, please contact us:</p>
+      <ul>
+        <li>Email: <a href="mailto:support@mailmergepro.com">support@mailmergepro.com</a></li>
+        <li>GitHub: <a href="https://github.com/itsjamessmith" target="_blank" rel="noopener">github.com/itsjamessmith</a></li>
+      </ul>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none; padding-top:0;">
+        <span>&copy; 2026 MailMerge-Pro by <a href="https://github.com/itsjamessmith" target="_blank" rel="noopener" style="color:rgba(255,255,255,.7);">itsjamessmith</a></span>
+        <div class="footer-bottom-links">
+          <a href="privacy.html">Privacy</a>
+          <a href="terms.html">Terms</a>
+          <a href="support.html">Support</a>
+          <a href="index.html">Home</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MailMerge-Pro — Free Enterprise Mail Merge for Microsoft 365</title>
+  <meta name="description" content="Send personalized bulk emails with CC, BCC, attachments, and more — directly from Outlook. Free, open source, and your data never leaves your tenant.">
+  <meta name="keywords" content="mail merge, outlook, microsoft 365, bulk email, personalized email, free mail merge, enterprise email">
+  <meta name="author" content="itsjamessmith">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="MailMerge-Pro — Free Enterprise Mail Merge for Microsoft 365">
+  <meta property="og:description" content="Send personalized bulk emails with CC, BCC, attachments, and more — directly from Outlook. No third-party servers.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://itsjamessmith.github.io/mailmerge-pro-site/">
+  <meta property="og:image" content="https://itsjamessmith.github.io/mailmerge-pro-site/assets/og-image.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MailMerge-Pro — Free Enterprise Mail Merge for Microsoft 365">
+  <meta name="twitter:description" content="Send personalized bulk emails directly from Outlook. Free and open source.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <a href="#" class="nav-logo" aria-label="MailMerge-Pro home">
+        <svg viewBox="0 0 64 64" width="36" height="36" aria-hidden="true">
+          <rect width="64" height="64" rx="12" fill="#0078d4"/>
+          <text x="32" y="46" font-family="Inter,sans-serif" font-size="38" font-weight="700" fill="#fff" text-anchor="middle">M</text>
+        </svg>
+        MailMerge-Pro
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#security">Security</a></li>
+        <li><a href="#comparison">Compare</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#docs">Docs</a></li>
+        <li><a href="#" class="btn btn-primary nav-cta">Get it Free</a></li>
+      </ul>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       HERO
+       ============================================================ -->
+  <header class="hero" id="hero">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <div class="hero-badge">100% Free &amp; Open Source</div>
+        <h1>Enterprise <span>Mail Merge</span> for Microsoft 365</h1>
+        <p class="hero-subtitle">
+          Send personalized bulk emails with CC, BCC, attachments, and more — directly from Outlook.
+          No third-party servers. Your data never leaves your tenant.
+        </p>
+        <div class="btn-group">
+          <a href="#" class="btn btn-primary">
+            <span aria-hidden="true">🏪</span> Get it Free from AppSource
+          </a>
+          <a href="#" class="btn btn-secondary">
+            <span aria-hidden="true">▶</span> Watch Demo
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <div class="hero-stat-value" data-counter="50" data-suffix="+">0+</div>
+            <div class="hero-stat-label">Features</div>
+          </div>
+          <div>
+            <div class="hero-stat-value" data-counter="6">0</div>
+            <div class="hero-stat-label">Languages</div>
+          </div>
+          <div>
+            <div class="hero-stat-value" data-counter="0" data-suffix="">$0</div>
+            <div class="hero-stat-label">Forever Free</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-illustration">
+          <div class="hero-card">
+            <div class="hero-card-icon">📊</div>
+            <div class="hero-card-label">Spreadsheet</div>
+          </div>
+          <div class="hero-card">
+            <div class="hero-card-icon">✉️</div>
+            <div class="hero-card-label">Email Template</div>
+          </div>
+          <div class="hero-card">
+            <div class="hero-card-icon">👤</div>
+            <div class="hero-card-label">Personalize</div>
+          </div>
+          <div class="hero-card">
+            <div class="hero-card-icon">🚀</div>
+            <div class="hero-card-label">Send</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       HOW IT WORKS
+       ============================================================ -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="container">
+      <div class="section-badge reveal">How It Works</div>
+      <h2 class="section-title reveal">Three simple steps</h2>
+      <p class="section-subtitle reveal">Get from spreadsheet to personalized emails in minutes — no training required.</p>
+
+      <div class="steps-grid">
+        <div class="step reveal">
+          <div class="step-number">1</div>
+          <div class="step-icon">📊</div>
+          <h3>Upload Your Spreadsheet</h3>
+          <p>Import your recipients from an Excel or CSV file. Map columns like {FirstName}, {Email}, {Company} to merge fields automatically.</p>
+        </div>
+        <div class="step reveal">
+          <div class="step-number">2</div>
+          <div class="step-icon">✏️</div>
+          <h3>Compose Your Email</h3>
+          <p>Write your email using the rich text editor. Insert merge fields anywhere in the subject or body. Load a saved template or start fresh.</p>
+        </div>
+        <div class="step reveal">
+          <div class="step-number">3</div>
+          <div class="step-icon">🚀</div>
+          <h3>Preview, Test &amp; Send</h3>
+          <p>Preview each personalized email before sending. Send a test to yourself, then deliver to all recipients with one click.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FEATURES
+       ============================================================ -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-badge reveal">Features</div>
+      <h2 class="section-title reveal">Everything you need for professional mail merge</h2>
+      <p class="section-subtitle reveal">Over 50 features packed into a free add-in — purpose-built for Microsoft 365 enterprises.</p>
+
+      <!-- Core Mail Merge -->
+      <div class="feature-group reveal">
+        <h3 class="feature-group-title">📬 Core Mail Merge</h3>
+        <div class="feature-cards">
+          <div class="feature-card">
+            <div class="feature-card-icon">📊</div>
+            <h4>Excel &amp; CSV Import</h4>
+            <p>Import recipients from Excel (.xlsx) or CSV files with automatic column detection and mapping.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-card-icon">🏷️</div>
+            <h4>Merge Fields Everywhere</h4>
+            <p>Use {FirstName}, {Company}, or any column in both the subject line and email body for full personalization.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-card-icon">👥</div>
+            <h4>Per-Recipient CC &amp; BCC</h4>
+            <p>Set unique CC and BCC addresses for each recipient directly from your spreadsheet columns.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-card-icon">📋</div>
+            <h4>Global CC &amp; BCC</h4>
+            <p>Add CC or BCC addresses that apply to every email in the campaign — great for compliance or managers.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-card-icon">📮</div>
+            <h4>Send from Alias / Shared Mailbox</h4>
+            <p>Send as any alias or shared mailbox you have access to — perfect for team or department communications.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-card-icon">🔤</div>
+            <h4>HTML &amp; Plain Text</h4>
+            <p>Compose in rich HTML with full formatting or switch to plain text mode for simple messages.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Attachments -->
+      <div class="feature-group reveal">
+        <h3 class="feature-group-title">📎 Attachments</h3>
+        <div class="feature-cards">
+          <div class="feature-card">
+            <div class="feature-card-icon">📄</div>
+            <h4>Per-Recipient Attachments</h4>
+            <p>Send unique files to each recipient by matching attachment filenames to a spreadsheet column.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-card-icon">📂</div>
+            <h4>Global Attachments</h4>
+            <p>Attach files that go with every email in the campaign — brochures, policies, or catalogs.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-card-icon">⬆️</div>
+            <h4>Large File Support</h4>
+            <p>Files over 3 MB are automatically handled via upload sessions — no manual workarounds needed.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-card-icon">🔗</div>
+            <h4>Filename Matching</h4>
+            <p>Map attachment filenames from a spreadsheet column for fully automated per-recipient file delivery.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Templates & Content -->
+      <div class="feature-group reveal">
+        <h3 class="feature-group-title">📝 Templates &amp; Content</h3>
+        <div class="feature-cards">
+          <div class="feature-card">
+            <div class="feature-card-icon">💾</div>
+            <h4>Email Templates Library</h4>
+            <p>Save, load, and manage reusable email templates. Share best-performing templates across campaigns.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-card-icon">🎨</div>
+            <h4>3 Built-in Templates</h4>
+            <p>Get started immediately with professionally designed templates for common use cases.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-card-icon">📥</div>
+            <h4>HTML Template Import</h4>
+            <p>Drag and drop any HTML file to import external templates — works with popular email design tools.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-card-icon">✍️</div>
+            <h4>Rich Text Editor (WYSIWYG)</h4>
+            <p>Full formatting toolbar with fonts, colors, tables, images, and links — no coding required.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-card-icon">✒️</div>
+            <h4>Outlook Signature Auto-Insert</h4>
+            <p>Your Outlook signature is automatically appended, keeping every email professionally branded.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Advanced Sending -->
+      <div class="feature-group reveal">
+        <h3 class="feature-group-title">⚡ Advanced Sending</h3>
+        <div class="feature-cards">
+          <div class="feature-card">
+            <div class="feature-card-icon">⏰</div>
+            <h4>Scheduled Sending</h4>
+            <p>Pick a future date and time to send your campaign — reach recipients at the optimal moment.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-card-icon">🔬</div>
+            <h4>A/B Testing</h4>
+            <p>Split recipients into groups and compare different subject lines or content to optimize results.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-card-icon">📬</div>
+            <h4>Read Receipts &amp; Priority</h4>
+            <p>Request read receipts and set high importance flags for time-sensitive communications.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-card-icon">🚫</div>
+            <h4>Unsubscribe Header</h4>
+            <p>Automatically include List-Unsubscribe headers for email compliance and deliverability.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-card-icon">🐢</div>
+            <h4>Send Throttling</h4>
+            <p>Configure delays between emails to stay within sending limits and improve deliverability.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Campaign Management -->
+      <div class="feature-group reveal">
+        <h3 class="feature-group-title">📊 Campaign Management</h3>
+        <div class="feature-cards">
+          <div class="feature-card">
+            <div class="feature-card-icon">🏷️</div>
+            <h4>Campaign Naming &amp; History</h4>
+            <p>Name your campaigns and access full history — track what was sent, when, and to whom.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-card-icon">📈</div>
+            <h4>Admin Dashboard</h4>
+            <p>View campaign statistics, success rates, and error reports in a local admin dashboard.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-card-icon">📋</div>
+            <h4>Export Results to CSV</h4>
+            <p>Download detailed campaign results for reporting, auditing, or further analysis.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-card-icon">👥</div>
+            <h4>Contact Groups</h4>
+            <p>Save and reuse recipient lists as contact groups — no need to re-import spreadsheets.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-card-icon">🔀</div>
+            <h4>Many-to-One Merge</h4>
+            <p>Group multiple spreadsheet rows by email address — perfect for order summaries and reports.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Enterprise Features -->
+      <div class="feature-group reveal">
+        <h3 class="feature-group-title">🏢 Enterprise Features</h3>
+        <div class="feature-cards">
+          <div class="feature-card">
+            <div class="feature-card-icon">🏛️</div>
+            <h4>M365 Admin Center Deployment</h4>
+            <p>Deploy centrally to your entire organization via the Microsoft 365 admin center — no user action needed.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-card-icon">📱</div>
+            <h4>Intune Deployment</h4>
+            <p>Push the add-in via Microsoft Intune for managed devices and zero-touch provisioning.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-card-icon">🖥️</div>
+            <h4>All Outlook Platforms</h4>
+            <p>Works on Outlook Web, Desktop, Mac, and the new Outlook (Monarch) — one add-in, every platform.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-card-icon">🌐</div>
+            <h4>Multi-Language UI</h4>
+            <p>Available in 6 languages out of the box — English, Spanish, French, German, Portuguese, and Japanese.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-card-icon">🌙</div>
+            <h4>Dark Mode Support</h4>
+            <p>Full dark mode support that follows your Outlook theme preference — easy on the eyes.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-card-icon">🔐</div>
+            <h4>MSAL v3 + Nested App Auth</h4>
+            <p>Enterprise-grade authentication using MSAL v3 with Nested App Authentication for seamless SSO.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECURITY & PRIVACY
+       ============================================================ -->
+  <section class="security" id="security">
+    <div class="container">
+      <div class="section-badge reveal">Security &amp; Privacy</div>
+      <h2 class="section-title reveal">Your data never leaves your Microsoft 365 tenant</h2>
+      <p class="section-subtitle reveal">Built with a zero-trust, privacy-first architecture — no data is ever sent to third-party servers.</p>
+
+      <div class="security-grid">
+        <div class="security-points reveal">
+          <div class="security-point">
+            <div class="security-point-icon">🔒</div>
+            <div>
+              <h4>No Third-Party Servers</h4>
+              <p>All communication flows directly between your browser and Microsoft Graph API. We operate no backend servers.</p>
+            </div>
+          </div>
+          <div class="security-point">
+            <div class="security-point-icon">🛡️</div>
+            <div>
+              <h4>No Data Collection</h4>
+              <p>Zero analytics, zero tracking, zero telemetry. We don't collect, store, or process any of your data.</p>
+            </div>
+          </div>
+          <div class="security-point">
+            <div class="security-point-icon">💻</div>
+            <div>
+              <h4>Client-Side Processing</h4>
+              <p>All spreadsheet parsing, email composition, and merge operations happen entirely in your browser.</p>
+            </div>
+          </div>
+          <div class="security-point">
+            <div class="security-point-icon">🔑</div>
+            <div>
+              <h4>OAuth 2.0 + MSAL v3</h4>
+              <p>Industry-standard authentication via Microsoft's own identity platform. Tokens never leave your session.</p>
+            </div>
+          </div>
+          <div class="security-point">
+            <div class="security-point-icon">📖</div>
+            <div>
+              <h4>Open Source &amp; Auditable</h4>
+              <p>Every line of code is open source on GitHub. Your security team can audit the entire codebase.</p>
+            </div>
+          </div>
+          <div class="security-point">
+            <div class="security-point-icon">✅</div>
+            <div>
+              <h4>GDPR &amp; HIPAA Compatible</h4>
+              <p>Because no data leaves your tenant, MailMerge-Pro is compatible with GDPR, HIPAA, and other data residency requirements.</p>
+            </div>
+          </div>
+
+          <div class="security-badges">
+            <span class="security-badge-item">GDPR Compatible</span>
+            <span class="security-badge-item">HIPAA Compatible</span>
+            <span class="security-badge-item">SOC 2 Friendly</span>
+            <span class="security-badge-item">Open Source</span>
+          </div>
+        </div>
+
+        <div class="architecture reveal">
+          <h4>Architecture — Data Flow</h4>
+          <div class="arch-flow">
+            <div class="arch-node">
+              <div class="arch-node-icon">🖥️</div>
+              <div class="arch-node-label">Your Browser<br><small>Outlook Add-in</small></div>
+            </div>
+            <div class="arch-arrow">→</div>
+            <div class="arch-node">
+              <div class="arch-node-icon">☁️</div>
+              <div class="arch-node-label">Microsoft<br>Graph API</div>
+            </div>
+            <div class="arch-arrow">→</div>
+            <div class="arch-node">
+              <div class="arch-node-icon">📧</div>
+              <div class="arch-node-label">Exchange<br>Online</div>
+            </div>
+          </div>
+          <p class="arch-note">
+            ✅ Direct connection — no intermediary servers<br>
+            ❌ No data sent to MailMerge-Pro or any third party
+          </p>
+          <div style="margin-top: 24px; text-align: center;">
+            <a href="#" class="btn btn-white" style="font-size: .85rem;">Read Full Security Documentation →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       COMPARISON
+       ============================================================ -->
+  <section class="comparison" id="comparison">
+    <div class="container">
+      <div class="section-badge reveal">Compare</div>
+      <h2 class="section-title reveal">See how MailMerge-Pro stacks up</h2>
+      <p class="section-subtitle reveal">More features, zero cost. See why teams are switching to MailMerge-Pro.</p>
+
+      <div class="comparison-table-wrapper reveal">
+        <table class="comparison-table" role="table">
+          <thead>
+            <tr>
+              <th scope="col">Feature</th>
+              <th scope="col" class="highlight">MailMerge-Pro</th>
+              <th scope="col">SecureMailMerge</th>
+              <th scope="col">Mail Merge Toolkit</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Price</td>
+              <td class="highlight-col"><strong style="color: var(--success);">FREE</strong></td>
+              <td>$10/user/mo</td>
+              <td>$24 one-time</td>
+            </tr>
+            <tr>
+              <td>Per-recipient attachments</td>
+              <td class="highlight-col"><span class="check">✓</span></td>
+              <td><span class="check">✓</span></td>
+              <td><span class="check">✓</span></td>
+            </tr>
+            <tr>
+              <td>CC / BCC support</td>
+              <td class="highlight-col"><span class="check">✓</span></td>
+              <td><span class="check">✓</span></td>
+              <td><span class="check">✓</span></td>
+            </tr>
+            <tr>
+              <td>Email templates library</td>
+              <td class="highlight-col"><span class="check">✓</span></td>
+              <td><span class="cross">✗</span></td>
+              <td><span class="cross">✗</span></td>
+            </tr>
+            <tr>
+              <td>A/B testing</td>
+              <td class="highlight-col"><span class="check">✓</span></td>
+              <td><span class="cross">✗</span></td>
+              <td><span class="cross">✗</span></td>
+            </tr>
+            <tr>
+              <td>Scheduled sending</td>
+              <td class="highlight-col"><span class="check">✓</span></td>
+              <td><span class="cross">✗</span></td>
+              <td><span class="cross">✗</span></td>
+            </tr>
+            <tr>
+              <td>Multi-language (6 languages)</td>
+              <td class="highlight-col"><span class="check">✓</span></td>
+              <td><span class="cross">✗</span></td>
+              <td><span class="cross">✗</span></td>
+            </tr>
+            <tr>
+              <td>Admin dashboard</td>
+              <td class="highlight-col"><span class="check">✓</span></td>
+              <td><span class="cross">✗</span></td>
+              <td><span class="cross">✗</span></td>
+            </tr>
+            <tr>
+              <td>Contact groups</td>
+              <td class="highlight-col"><span class="check">✓</span></td>
+              <td><span class="cross">✗</span></td>
+              <td><span class="cross">✗</span></td>
+            </tr>
+            <tr>
+              <td>Open source</td>
+              <td class="highlight-col"><span class="check">✓</span></td>
+              <td><span class="cross">✗</span></td>
+              <td><span class="cross">✗</span></td>
+            </tr>
+            <tr>
+              <td>No data to third party</td>
+              <td class="highlight-col"><span class="check">✓</span></td>
+              <td><span class="check">✓</span></td>
+              <td><span class="check">✓</span></td>
+            </tr>
+            <tr>
+              <td>Works in New Outlook</td>
+              <td class="highlight-col"><span class="check">✓</span></td>
+              <td><span class="check">✓</span></td>
+              <td><span class="cross">✗</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PRICING
+       ============================================================ -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="section-badge reveal">Pricing</div>
+      <h2 class="section-title reveal" style="color:#fff;">Free for everyone. Forever.</h2>
+      <p class="section-subtitle reveal" style="color:rgba(255,255,255,.75);">No credit card. No trial period. No hidden fees. Just powerful mail merge.</p>
+
+      <div class="pricing-card reveal">
+        <div class="pricing-amount">$0</div>
+        <div class="pricing-period">Free forever — unlimited users, unlimited emails</div>
+        <ul class="pricing-features">
+          <li>All 50+ features included</li>
+          <li>Unlimited recipients per campaign</li>
+          <li>Per-recipient attachments</li>
+          <li>A/B testing &amp; scheduled sending</li>
+          <li>Email templates library</li>
+          <li>Admin dashboard &amp; analytics</li>
+          <li>Multi-language UI (6 languages)</li>
+          <li>Priority-free community support</li>
+        </ul>
+        <a href="#" class="btn btn-primary" style="width:100%; justify-content:center;">
+          Get it Free from AppSource
+        </a>
+      </div>
+
+      <p class="pricing-enterprise reveal">
+        Need dedicated enterprise support? <a href="mailto:support@mailmergepro.com">Contact us</a> for custom SLAs.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FAQ
+       ============================================================ -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <div class="section-badge reveal">FAQ</div>
+      <h2 class="section-title reveal">Frequently asked questions</h2>
+      <p class="section-subtitle reveal">Everything you need to know about MailMerge-Pro.</p>
+
+      <div class="faq-list">
+
+        <div class="faq-item reveal">
+          <button class="faq-question" aria-expanded="false">
+            What is MailMerge-Pro?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">
+              MailMerge-Pro is a free, open-source Outlook add-in for Microsoft 365 that lets you send personalized bulk emails directly from Outlook. It supports merge fields, per-recipient attachments, CC/BCC, scheduling, A/B testing, and much more — all without sending your data to any third-party server.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-question" aria-expanded="false">
+            Is it really free?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">
+              Yes — 100% free with no hidden fees, no trial period, and no feature limitations. MailMerge-Pro is open source and available at no cost for individuals, teams, and enterprises. All features are included for every user.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-question" aria-expanded="false">
+            How do I install it?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">
+              You can install MailMerge-Pro from the Microsoft AppSource marketplace, or your IT admin can deploy it centrally via the Microsoft 365 admin center or Microsoft Intune. Individual users can also sideload it in Outlook by uploading the manifest file.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-question" aria-expanded="false">
+            What data does it access?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">
+              MailMerge-Pro requests only the minimum Microsoft Graph API permissions needed: sending mail on your behalf and reading your profile. It accesses the spreadsheet you upload (processed entirely in your browser) and your Outlook compose window. No data is sent to external servers.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-question" aria-expanded="false">
+            Where is my data stored?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">
+              Your data stays within your Microsoft 365 tenant at all times. Emails are sent via Microsoft Graph to Exchange Online. Locally, the add-in uses browser sessionStorage for authentication tokens and localStorage for saved templates and preferences. All local data is cleared when you sign out.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-question" aria-expanded="false">
+            Does it work with shared mailboxes?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">
+              Yes! MailMerge-Pro supports sending from shared mailboxes and aliases. If you have Send As or Send on Behalf permissions for a shared mailbox, you can select it as the sender for your campaigns.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-question" aria-expanded="false">
+            What are the system requirements?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">
+              MailMerge-Pro requires a Microsoft 365 account (Business Basic or higher) and works on Outlook on the web, Outlook Desktop (Windows), Outlook for Mac, and the new Outlook (Monarch). It supports Mailbox Requirement Set 1.5 and above.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-question" aria-expanded="false">
+            How many emails can I send?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">
+              MailMerge-Pro itself has no sending limits. However, your Microsoft 365 tenant has Exchange Online sending limits (typically 10,000 recipients per day). The built-in send throttling feature helps you stay within these limits automatically.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-question" aria-expanded="false">
+            Can I send different attachments to each recipient?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">
+              Absolutely. Upload your attachments and map a spreadsheet column containing filenames. MailMerge-Pro will automatically match and attach the correct file to each recipient's email. You can also add global attachments that go to everyone.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-question" aria-expanded="false">
+            Does it work on Mac?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">
+              Yes. MailMerge-Pro works on Outlook for Mac, Outlook on the web, Outlook Desktop (Windows), and the new Outlook (Monarch). It's a web-based add-in that runs on all supported Outlook platforms.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-question" aria-expanded="false">
+            Does it support CC and BCC?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">
+              Yes — both per-recipient and global CC/BCC. You can set unique CC and BCC addresses for each recipient from spreadsheet columns, and also add global CC/BCC addresses that apply to every email in the campaign.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-question" aria-expanded="false">
+            How do I send from an alias?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">
+              In the campaign settings, select "Send from alias/shared mailbox" and choose any email alias or shared mailbox you have permission to send from. The add-in will use the Microsoft Graph API to send as that address.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-question" aria-expanded="false">
+            Can I schedule emails?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">
+              Yes. MailMerge-Pro includes a date and time picker for scheduled sending. Choose when your campaign should be delivered, and the emails will be queued and sent at the specified time via Microsoft Graph.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-question" aria-expanded="false">
+            Is it GDPR compliant?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">
+              Yes. Because MailMerge-Pro processes all data client-side and never sends data to third-party servers, it is compatible with GDPR, HIPAA, and other data protection regulations. Your data stays within your Microsoft 365 tenant's geographic region.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-question" aria-expanded="false">
+            How do I uninstall it?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">
+              Individual users can remove the add-in from Outlook by going to "Get Add-ins" → "My Add-ins" and clicking "Remove." Admins can remove it from all users via the Microsoft 365 admin center under "Settings" → "Integrated Apps."
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-question" aria-expanded="false">
+            Who built this?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">
+              MailMerge-Pro is built and maintained by <a href="https://github.com/itsjamessmith" target="_blank" rel="noopener">itsjamessmith</a>, an open-source developer passionate about building free productivity tools for Microsoft 365. The project is fully open source on GitHub.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-question" aria-expanded="false">
+            How do I get support?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">
+              For bug reports and feature requests, please open an issue on our <a href="#" target="_blank" rel="noopener">GitHub repository</a>. For general questions, email <a href="mailto:support@mailmergepro.com">support@mailmergepro.com</a>. You can also visit our <a href="support.html">support page</a> for more options.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       GETTING STARTED / DOCS
+       ============================================================ -->
+  <section class="docs" id="docs">
+    <div class="container">
+      <div class="section-badge reveal">Documentation</div>
+      <h2 class="section-title reveal">Get started in minutes</h2>
+      <p class="section-subtitle reveal">Everything you need to deploy, configure, and master MailMerge-Pro.</p>
+
+      <div class="docs-grid">
+        <a href="#" class="doc-card reveal">
+          <div class="doc-card-icon">🚀</div>
+          <h3>Quick Start Guide</h3>
+          <p>Install and send your first mail merge campaign in under 5 minutes.</p>
+          <span class="btn btn-secondary" style="font-size:.85rem;">Read Guide →</span>
+        </a>
+        <a href="#" class="doc-card reveal">
+          <div class="doc-card-icon">📖</div>
+          <h3>User Guide</h3>
+          <p>Complete documentation for every feature, setting, and workflow.</p>
+          <span class="btn btn-secondary" style="font-size:.85rem;">Read Docs →</span>
+        </a>
+        <a href="#" class="doc-card reveal">
+          <div class="doc-card-icon">🏢</div>
+          <h3>Deployment Guide</h3>
+          <p>IT admin guide for centralized deployment via M365 admin center or Intune.</p>
+          <span class="btn btn-secondary" style="font-size:.85rem;">Deploy Now →</span>
+        </a>
+        <a href="#" class="doc-card reveal">
+          <div class="doc-card-icon">🔐</div>
+          <h3>Security Documentation</h3>
+          <p>Detailed security architecture, permissions, and compliance information.</p>
+          <span class="btn btn-secondary" style="font-size:.85rem;">Review Security →</span>
+        </a>
+        <a href="https://github.com/itsjamessmith" class="doc-card reveal" target="_blank" rel="noopener">
+          <div class="doc-card-icon">💻</div>
+          <h3>GitHub Repository</h3>
+          <p>Browse the source code, report issues, and contribute to the project.</p>
+          <span class="btn btn-secondary" style="font-size:.85rem;">View Source →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo" style="color:#fff;">
+            <svg viewBox="0 0 64 64" width="32" height="32" aria-hidden="true">
+              <rect width="64" height="64" rx="12" fill="#0078d4"/>
+              <text x="32" y="46" font-family="Inter,sans-serif" font-size="38" font-weight="700" fill="#fff" text-anchor="middle">M</text>
+            </svg>
+            MailMerge-Pro
+          </a>
+          <p>Free, open-source enterprise mail merge for Microsoft 365. Send personalized bulk emails directly from Outlook — no third-party servers.</p>
+        </div>
+        <div>
+          <h4>Product</h4>
+          <ul class="footer-links">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#comparison">Compare</a></li>
+            <li><a href="#security">Security</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Resources</h4>
+          <ul class="footer-links">
+            <li><a href="#docs">Documentation</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="support.html">Support</a></li>
+            <li><a href="https://github.com/itsjamessmith" target="_blank" rel="noopener">GitHub</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <ul class="footer-links">
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Use</a></li>
+            <li><a href="mailto:support@mailmergepro.com">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 MailMerge-Pro by <a href="https://github.com/itsjamessmith" target="_blank" rel="noopener" style="color:rgba(255,255,255,.7);">itsjamessmith</a></span>
+        <div class="footer-bottom-links">
+          <a href="privacy.html">Privacy</a>
+          <a href="terms.html">Terms</a>
+          <a href="#security">Security</a>
+          <a href="support.html">Support</a>
+          <a href="https://github.com/itsjamessmith" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
